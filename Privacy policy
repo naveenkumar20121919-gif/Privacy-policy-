@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Pen Fight Ultimate</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.7;
+  color: #222;
+}
+h1, h2 { color: #111; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<h2>Pen Fight Ultimate</h2>
+<p>Effective Date: December 6, 2026</p>
+
+<h2>Information Collection</h2>
+<p>Pen Fight Ultimate does not directly collect or store personal information.</p>
+
+<h2>Offline Gameplay</h2>
+<p>The game supports offline gameplay and does not require an internet connection for offline features.</p>
+
+<h2>WhatsApp Integration</h2>
+<p>WhatsApp is used only to share multiplayer invitation links or codes. The game does not access WhatsApp messages or contacts. WhatsApp handles its own data according to its privacy policy.</p>
+
+<h2>Third-Party Services</h2>
+<p>The game does not use advertising or analytics services.</p>
+
+<h2>Children's Privacy</h2>
+<p>The game does not knowingly collect personal information from children.</p>
+
+<h2>Contact</h2>
+<p>For privacy-related questions, contact the developer through the app store listing.</p>
+
+</body>
+</html>
